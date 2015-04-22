@@ -11,7 +11,7 @@
 - `shift-space` = Toggle zoom
 
 ###Wizard Mode
-Wizard mode may be enabled by appending some hash tags (anchor, fragment identifier) to the URL. Try some except for `#wizard-mode`.
+Wizard mode may be enabled by appending some hash tags (anchor, fragment identifier) to the URL. Try to find them. Do not try `#wizard-mode`.
 
 ###(Very) Useful links
 - [Guidebook for NetHack 3.4](http://www.nethack.org/v343/Guidebook.html)
