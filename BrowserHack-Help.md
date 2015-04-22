@@ -7,8 +7,8 @@
 ###Keyboard Shortcuts
 - `?` = NetHack Help
 - `shift-click` = Magic (only on tiles)
-  - very handy with `_`
 - `shift-space` = Toggle zoom
+  - very handy with `_`
 
 ###Wizard Mode
 Wizard mode may be enabled by appending some hash tags (anchor, fragment identifier) to the URL. Try to find them. Do not try `#wizard-mode`.
